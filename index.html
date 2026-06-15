@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkHub – Professional Workspace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">WorkHub</h1>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" aria-label="Toggle light/dark theme">
+                <svg id="theme-icon" viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M12 3a1 1 0 011 1v2a1 1 0 01-2 0V4a1 1 0 011-1zm5.657 2.343a1 1 0 011.414 0l1.414 1.414a1 1 0 01-1.414 1.414L17.657 6.757a1 1 0 010-1.414zM21 11a1 1 0 010 2h-2a1 1 0 010-2h2zm-3.343 6.657a1 1 0 010 1.414l-1.414 1.414a1 1 0 01-1.414-1.414l1.414-1.414a1 1 0 011.414 0zM12 17a5 5 0 100-10 5 5 0 000 10zm-7 2a1 1 0 010-2h2a1 1 0 010 2H5zm1.343-9.657a1 1 0 010-1.414L7.757 6.343a1 1 0 011.414 1.414L6.757 9.172a1 1 0 01-1.414 0zM4 11a1 1 0 010-2h2a1 1 0 010 2H4z" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Empowering Your Business</h2>
+            <p>Professional tools, seamless collaboration, and reliable support.</p>
+            <a href="#contact" class="btn-primary">Get Started</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About WorkHub</h2>
+            <p>WorkHub is designed for teams that value efficiency and clarity. Our platform integrates project management, communication, and analytics into one sleek interface.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <article class="service-card">
+                    <h3>Project Management</h3>
+                    <p>Track tasks, set milestones, and visualize progress.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Team Collaboration</h3>
+                    <p>Chat, share files, and hold video meetings directly in the app.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Analytics & Reporting</h3>
+                    <p>Gain insights with real‑time dashboards and custom reports.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required minlength="2">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+                <p id="form-status" class="form-status" role="alert" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> WorkHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
